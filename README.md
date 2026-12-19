@@ -14,3 +14,11 @@ https://cdimage.ubuntu.com/ubuntu-base/releases/14.04/release/ubuntu-base-14.04-
 3. 22.04
 
 https://cdimage.ubuntu.com/ubuntu-base/releases/22.04/release/ubuntu-base-22.04-base-arm64.tar.gz
+
+4. 25.10
+
+https://cdimage.ubuntu.com/ubuntu-base/releases/25.10/release/ubuntu-base-25.10-base-arm64.tar.gz
+
+5. 24.04.3
+
+https://cdimage.ubuntu.com/ubuntu-base/releases/24.04/release/ubuntu-base-24.04.3-base-arm64.tar.gz
