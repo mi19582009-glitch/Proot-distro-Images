@@ -1,0 +1,11 @@
+echo ' INSTALL CHIMERA ' 
+mkdir ChimeraBase
+cd ChimeraBase
+mkdir 1.90.0
+echo ' Dowload Rootfs Chimera Linux Cargo aarch64 '
+figlet 1.90.0
+cd 1.90.0
+wget https://repo.chimera-linux.org/live/20250214/chimera-linux-aarch64-ROOTFS-20250214-full.tar.gz
+pd install -n ChimeraBase ~/ChimeraBase/1.90.0/chimera-linux-aarch64-ROOTFS-20250214-full.tar.gz
+echo ' Done ✓ Chimera Linux 1.90.0 aarch64 '
+

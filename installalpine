@@ -1,0 +1,12 @@
+echo ' INSTALL ALPINE '
+pkg install proot proot-distro python python-pip figlet
+echo ' Create Directores '
+mkdir AlpineBase
+cd AlpineBase
+mkdir 3.18.0
+echo ' Dowload Rootfs Alpine 3.18.0 aarch64 '
+cd 3.18.0
+figlet 3.18.0
+wget https://dl-cdn.alpinelinux.org/v3.18/releases/aarch64/alpine-minirootfs-3.18.0-aarch64.tar.gz
+pd install -n Alpine3.18.0 ~/AlpineBase/3.18.0/alpine-minirootfs-3.18.0-aarch64.tar.gz
+echo ' Done ✓ Alpine Mini Rootfs 3.18.0 Aarh64 '

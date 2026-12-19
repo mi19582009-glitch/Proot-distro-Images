@@ -1,0 +1,50 @@
+echo ' INSTALL UBUNTU '
+echo ' Install Packege '
+pkg install python-pip python proot proot-distro figlet
+echo ' Create Directores '
+mkdir UbuntuBase
+cd UbuntuBase
+mkdir 20.04.1
+mkdir 22.04
+mkdir 14.04
+mkdir 24.04
+mkdir 25.10
+echo ' Done ✓ '
+echo ' Dowload Rootfs Ubuntu Base 20.04.1 Arm64 '
+cd 20.04.1
+figlet 20.04.1
+wget https://cdimage.ubuntu.com/ubuntu-base/releases/20.04.1/release/ubuntu-base-20.04.1-base-arm64.tar.gz
+pd install -n Base20.04.1 ~/UbuntuBase/20.04.1/ubuntu-base-20.04.1-base-arm64.tar.gz
+echo ' Done ✓ Ubuntu Base 20.04.1 Arm64 '
+cd
+cd UbuntuBase
+echo ' Dowload Rootfs Ubuntu Base 22.04 Arm64 '
+figlet 22.04
+cd 22.04
+wget https://cdimage.ubuntu.com/ubuntu-base/releases/22.04/release/ubuntu-base-22.04-base-arm64.tar.gz
+pd install -n Base22.04 ~/UbuntuBase/22.04/ubuntu-base-22.04-base-arm64.tar.gz
+echo ' Done ✓ Ubuntu Base 22.04 '
+cd
+cd UbuntuBase
+echo ' Dowload Rootfs Ubuntu Base 14.04 Arm64 '
+figlet 14.04
+cd 14.04
+wget https://cdimage.ubuntu.com/ubuntu-base/releases/14.04/release/ubuntu-base-14.04-core-arm64.tar.gz
+pd install -n Base14.04 ~/UbuntuBase/14.04/ubuntu-base-14.04-core-arm64.tar.gz
+echo ' Done ✓ Ubuntu Base 14.04 '
+cd
+cd UbuntuBase
+echo ' Dowload Rootfs Ubuntu Base 24.04 Arm64 '
+figlet 24.04
+cd 24.04
+wget https://cdimage.ubuntu.com/ubuntu-base/releases/24.04/release/ubuntu-base-24.04.3-base-arm64.tar.gz
+pd install -n Base24.04 ~/UbuntuBase/24.04/ubuntu-base-24.04.3-base-arm64.tar.gz
+echo ' Done ✓ Ubuntu Base 24.04 '
+echo ' Dowload Rootfs Ubuntu Base 25.10 Arm64 '
+cd
+cd UbuntuBase
+figlet 25.10
+cd 25.10
+wget https://cdimage.ubuntu.com/ubuntu-base/releases/25.10/release/ubuntu-base-25.10-base-arm64.tar.gz
+pd install -n Base25.10 ~/UbuntuBase/25.10/ubuntu-base-25.10-base-arm64.tar.gz
+echo ' Done ✓ Ubuntu Base 25.10 '
